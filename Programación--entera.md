@@ -11,13 +11,13 @@ Una restricción u otra (XOR)
 > xor  
 > 2·x1 + 3·x2 < 13    
 
-=> 
+### ⇒ 
 
 > x1 + 5·x2 < 10 + M·b1  
 > xor  
 > 2·x1 + 3·x2 < 13 +M·b2  
 
-=>
+### ⇒
 
 > x1 + 5·x2 < 10 + M·b1  
 > 2·x1 + 3·x2 < 13 + M·b2  
