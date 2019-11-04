@@ -7,18 +7,18 @@ Variables binarias
 
 Decidir una opción binaria  
 Una restricción u otra (XOR)  
-> x1+5x2< 10
-> xor
-> 2x1+3x2< 13  
+> x1+5x2< 10  
+> xor  
+> 2x1+3x2< 13    
 
 => 
 
-> x1+5x2< 10 + M·b1
-> xor
-> 2x1+3x2< 13 +M·b2
+> x1+5x2< 10 + M·b1  
+> xor  
+> 2x1+3x2< 13 +M·b2  
 
 =>
 
-> x1+5x2< 10 + M·b1
-> 2x1+3x2< 13 +M·b2
-> b1+b2=1
+> x1+5x2< 10 + M·b1  
+> 2x1+3x2< 13 +M·b2  
+> b1+b2=1  
